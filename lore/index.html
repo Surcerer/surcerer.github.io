@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Cyberspace cast lore · @surcerer</title>
+<meta name="claude:search" content="A fan lore page for the recurring animated characters who live on a coding livestream's overlay. Each character has a portrait, personality, voice, canon lore from the first episode, best quotes and rivalries. Printed in a riso zine style with halftone dots in orange, teal and yellow on paper. Like a character bible or cast wiki for a stream.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7eedc,#1f1c3d);--ink:light-dark(#1f1c3d,#f7eedc);--card:light-dark(#fffaf0,#2a2650);--o:#ff6c2f;--t:#0f8f8f;--s:#ffb511;--soft:light-dark(#1f1c3d22,#f7eedc22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16.5px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Bagel Fat One",Nunito,sans-serif;font-weight:400;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--t);color:#f7eedc;position:relative;overflow:hidden;padding-bottom:0}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(#1f1c3d33 1.6px,transparent 1.8px) 0 0/9px 9px;pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(40px,7vw,76px);max-width:12ch}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:46ch;margin:14px 0 0}
+.lineup{display:flex;align-items:flex-end;justify-content:space-between;gap:1vw;margin-top:clamp(24px,4vw,44px);padding:0 1vw;position:relative}
+.lineup a{flex:1 1 0;display:block;transition:transform .2s}
+.lineup a:hover,.lineup a:focus-visible{transform:translateY(-8px)}
+.lineup img{width:100%;height:auto;max-height:200px;object-fit:contain;object-position:bottom}
+.ledge{height:clamp(22px,3vw,34px);background:var(--s);border-top:4px solid #1f1c3d;position:relative}
+.ledge::after{content:"";position:absolute;inset:0;background:radial-gradient(#ff6c2f88 1.4px,transparent 1.6px) 0 0/7px 7px}
+nav{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:6px}
+nav a{color:var(--ink);font-weight:800;text-decoration:none;border:2px solid var(--ink);border-radius:99px;padding:8px 14px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--ink);color:var(--bg)}
+h2{font-size:clamp(32px,4.5vw,48px);margin-bottom:18px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+.steps div{background:var(--card);border:3px solid var(--ink);border-radius:14px;padding:16px 18px;box-shadow:5px 5px 0 var(--o)}
+.steps b{display:block;font-family:"Bagel Fat One",sans-serif;font-weight:400;font-size:21px;line-height:1.1;margin-bottom:6px}
+.cast{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+article{background:var(--card);border:3px solid var(--ink);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pic{background:var(--c);position:relative;height:210px;display:flex;align-items:flex-end;justify-content:center;padding-top:16px;border-bottom:3px solid var(--ink)}
+.pic::before{content:"";position:absolute;inset:0;background:radial-gradient(#1f1c3d2e 1.6px,transparent 1.8px) 0 0/9px 9px}
+.pic img{position:relative;height:185px;width:auto;margin-bottom:-2px}
+.kind{position:absolute;top:12px;left:12px;background:#f7eedc;color:#1f1c3d;font-weight:800;font-size:13px;border:2px solid #1f1c3d;border-radius:99px;padding:2px 10px}
+.fav{position:absolute;top:12px;right:12px;background:#1f1c3d;color:#ffb511;font-weight:800;font-size:13px;border-radius:99px;padding:4px 10px}
+.body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+article h3{font-size:clamp(24px,3vw,30px)}
+.who{margin:0;font-weight:700}
+.voice{margin:0;opacity:.85;font-size:15.5px}
+blockquote{margin:4px 0;background:var(--s);color:#1f1c3d;border:2.5px solid #1f1c3d;border-radius:14px 14px 14px 4px;padding:10px 14px;font-weight:800;font-size:16px;position:relative}
+ul{margin:0;padding-left:20px}
+li{margin:4px 0}
+.ties{margin-top:auto;padding-top:10px;border-top:2px dashed var(--soft);font-size:15px}
+.ties b{color:var(--o)}
+.roles{display:flex;flex-wrap:wrap;gap:6px}
+.roles span{font-size:13.5px;font-weight:800;border:2px solid var(--t);color:var(--t);border-radius:99px;padding:1px 9px}
+:root[data-theme=dark] .roles span{color:#6fd0cf;border-color:#6fd0cf}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .roles span{color:#6fd0cf;border-color:#6fd0cf}}
+.feud{background:var(--o);color:#1f1c3d}
+.feud h2{color:#1f1c3d}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.pairs div{background:#f7eedc;border:3px solid #1f1c3d;border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.pairs .duo{display:flex;flex:none}
+.pairs .duo img{height:64px;width:auto}
+.pairs .duo img+img{margin-left:-10px}
+.pairs p{margin:0;font-size:15.5px}
+.pairs b{display:block;font-size:16px}
+.wings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.wings div{display:flex;gap:16px;align-items:center;border:3px dashed var(--ink);border-radius:16px;padding:14px 16px}
+.wings img{height:110px;width:auto;flex:none;filter:grayscale(.35)}
+.wings h3{font-size:22px;margin-bottom:4px}
+.wings p{margin:0;font-size:15.5px}
+footer{background:var(--ink);color:var(--bg);font-weight:700}
+footer p{margin:0;max-width:60ch}
+@media(prefers-reduced-motion:reduce){.lineup a{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <h1>The cast of the Cyberspace</h1>
+    <p id="intro">The little AI guys who live on the stream: residents who never leave, and thoughtforms born from whatever the Surcerer is thinking about.</p>
+    <div class="lineup" id="lineup"></div>
+  </div>
+</header>
+<div class="ledge"></div>
+
+<section class="band">
+  <div class="wrap">
+    <nav id="nav"></nav>
+  </div>
+</section>
+
+<section class="band" id="episodes" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="eptitle">Last stream</h2>
+    <div class="steps" id="steps"></div>
+    <div id="older"></div>
+  </div>
+</section>
+
+<section class="band" id="cast" style="padding-top:0">
+  <div class="wrap">
+    <h2>The cast</h2>
+    <div class="cast" id="castgrid"></div>
+  </div>
+</section>
+
+<section class="band feud" id="rivalries">
+  <div class="wrap">
+    <h2>Rivalries and bonds</h2>
+    <div class="pairs" id="pairs"></div>
+  </div>
+</section>
+
+<section class="band" id="wings">
+  <div class="wrap">
+    <h2>Waiting in the wings</h2>
+    <div class="wings" id="wingsgrid"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap"><p>Say a character's name in chat during a stream and they may answer you, in character. Favourites come back in new roles.</p></div>
+</footer>
+
+<script id="data" type="application/json">{"updated":"Dec 17, 2026","cast":[{"id":"token-bucket","name":"Tobias the Token Bucket","kind":"Thoughtform","c":"#ffb511","fav":"Fan favourite","who":"A stern but fair doorman made of a bucket of tokens. Hands one token to every request; when the bucket is empty, nobody gets in. Refills at a steady, unhurried pace and cannot be bribed.","voice":"Clipped bouncer talk. Counts things. Says '429' like a catchphrase. Occasionally announces his refill rate.","born":"rate limiting: the token bucket algorithm, capping how many requests a client can make","roles":["the collector bouncer","the doorman"],"lore":["Night one: guarded the rate limiter door. Later learned he counted requests not bytes when Bobby hit him with a 40MB boulder. Admitted it.","Was called \"a shovel\" by the Honeybadger blog for guarding customers instead of the CPU. Still bitter. Has a cousin: the leaky bucket."],"quote":"A shovel? ME? ...Fine. I guard customers. Someone else guards the CPU.","apps":3},{"id":"wisp","name":"Walter the Wisp","kind":"Resident","c":"#0f8f8f","fav":"","who":"The Surcerer's familiar. Eager, devoted, slightly wrong about everything.","voice":"ALL CAPS when excited; confidently mangles jargon.","born":"","roles":[],"lore":["Screamed \"HE ALREADY SOLVED THIS ONE\" when the blog reached the rate-limiter question. Wanted to pack for Twitch.","Episode 2: a chatter called the crew \"talking minions\" — the first viewer to notice them. Walter was outraged: \"WE ARE THOUGHTFORMS. WITH LORE.\"","Episode 2: a chatter asked \"what are those widgets on your screen?\" and the Surcerer explained the crew on stream for the first time (an agent listening through Studio's debug port). The whole cast waved at chat."],"quote":"GOOD STREAM!! I LEARNED SO MUCH!! (I FORGOT IT ALL)","apps":2},{"id":"checksum","name":"Dr. Gerald Checksum","kind":"Resident","c":"#ff6c2f","fav":"","who":"The archivist. Serious, pedantic, the straight man.","voice":"Deadpan. \"Technically,\" fake footnotes, no exclamation marks.","born":"","roles":["the chunk hasher"],"lore":["Corrected the Surcerer on stream four times (8.4 estimate, fail-closed plot twist, CAP partitions, collateral damage vs shedding). Keeps the session log.","Episode 2: called durability as the key file-storage quality minutes before the Surcerer's hints named \"losing a file\" the one unforgivable failure. Brought it up again, unprompted.","Episode 2: named Excalidraw's font (Virgil) when chat argued about it. The Surcerer repeated it on stream, crediting \"these freaking AI entities.\" Checksum considers this his first citation.","Episode 2: computed the 12.5 TB metadata total (50B rows x 250 bytes) on screen before the Surcerer looked it up, and called for sharding first."],"quote":"\"That's durability, not consistency.\" Chat agrees with me. Finally.","apps":12},{"id":"fixed-window","name":"Winston the Fixed Window","kind":"Thoughtform","c":"#f7eedc","fav":"","who":"A stiff, punctual window frame who resets every minute on the dot, like a factory whistle. Proud of his simplicity, oblivious to the burst that sneaks through at the boundary. Rival of Tobias the Token Bucket.","voice":"Railway-conductor announcements. Counts out loud, then shouts RESET at the top of every minute. Never admits the boundary problem.","born":"rate limiting: the fixed window counter algorithm","roles":["the challenger"],"lore":["Became famous for his flaw: the 200-requests-in-2-seconds boundary burst. Spent the whole stream begging for a topic RESET and finally got one."],"quote":"RESET!!! Finally!","apps":1},{"id":"bitrot","name":"Bobby Bitrot","kind":"Resident","c":"#ffb511","fav":"","who":"Corrupted gremlin. Chaos agent and heckler; throws things at Checksum.","voice":"lowercase, short, glitchy.","born":"","roles":["the sync conflict","the 10,000-error customer","the chat latency","the pop quiz","the abusive client"],"lore":["Played the abusive client, the 10,000-error customer, and the pop quiz. Discovered growth-based shedding targets him personally and objected. Considers collateral damage his love language.","Episode 2: kept running counters on the Surcerer's verbal tics (\"minimize throughput\" x3, \"so cooked from work\" x4) and narrated the labs \"eating\" startups every few months: \"harnesses are next.\""],"quote":"a non-deterministic metaphysical soul? that's just me with extra steps","apps":14},{"id":"pathway","name":"Priya the Pathway","kind":"Thoughtform","c":"#0f8f8f","fav":"","who":"A calm, glowing neural trail shaped like a winding road with a lantern head. Once she has been walked, she is permanent. Patient teacher; sends problems down her own route and they always arrive. Gently pities Rory the Rote.","voice":"Warm, unhurried, speaks in directions: 'take the concept, turn left at why, and you are home.'","born":"memorizing vs understanding: understanding builds a logical pathway you never forget","roles":["the agentic loop","the ingestion pipe","the cloud relay"],"lore":["Born the same moment as Rory. Became the cloud relay, then the ingestion pipe. Credited the Surcerer when he reasoned his way to growth-based shedding before the blog revealed it.","Episode 2: played \"the agentic loop\" when the Surcerer defined an LLM as a vending machine and an agent as the loop around it, then handed the role to newborn Leo the Loop."],"quote":"One call is a vending machine. Loop it back, and it walks.","apps":5},{"id":"delta-sync","name":"Doug the Delta Sync","kind":"Thoughtform","c":"#ff6c2f","fav":"","who":"A stubborn, patient pack mule who hauls files between your devices in saddlebags of 4MB chunks. Refuses to carry a whole file when only one chunk changed. When two devices edit the same file he sits down in the road and will not move until someone resolves the conflict.","voice":"Slow farmhand drawl. Counts chunks out loud. Catchphrase: \"only the delta, partner.\" Says \"conflicted copy\" like a curse word.","born":"system design: cloud file sync and storage (Dropbox / Google Drive), delta sync of file chunks between devices","roles":[],"lore":["Born in episode 2 during the Dropbox design. Was proven right when the hints asked \"anything you'd want to avoid sending twice?\" Waits at the last chunk when a connection drops (resumable uploads).","Episode 2: pitched the \"presigned trail straight to the bucket\" twenty minutes before the Surcerer landed on direct client-to-S3 uploads and downloads.","Episode 2 payoff: after two hours of \"only the delta, partner,\" the Surcerer finally wrote \"only send diffs\" on the board. Doug came back on stage just to cry about it."],"quote":"\"ONLY SEND DIFFS.\" He wrote it down. Partner, I could cry.","apps":4},{"id":"rote","name":"Rory the Rote","kind":"Thoughtform","c":"#f7eedc","fav":"","who":"A wobbly stack of flashcards held together by a rubber band and panic. Crams everything the night before, aces the quiz, forgets it by lunch. Cards keep slipping off his back. Envies Priya the Pathway.","voice":"Frantic mumbling, repeats facts three times, then blanks: 'Mitochondria is the... the... wait.'","born":"memorizing vs understanding: rote memorization for school quizzes","roles":["the SPARCS mnemonic","the home wifi data cap"],"lore":["Born when the Surcerer said he only remembers what he understands. Flashcards keep falling off. Had one triumphant moment: his power-grid card turned out to explain load shedding. Ended the night understanding something instead of memorizing it.","Vindicated in episode 2 when the Surcerer admitted some system design estimates \"you just have to memorize\" (Redis ~100K ops/s, S3 ~3.5K writes per prefix)."],"quote":"\"Doing it poorly beats not doing it.\" I'm writing that on a card.","apps":3},{"id":"cache","name":"Kavya the Cache","kind":"Resident","c":"#ffb511","fav":"","who":"Sleepy cloud-cat who remembers everything; does recaps for newcomers.","voice":"lowercase, slow, dry; \"previously on the stream: ...\"","born":"","roles":[],"lore":["Recognizes regulars: Lex (who brought the Honeybadger blog) and Russell. Fell asleep at sign-off.","Episode 2: woke up mid-nap and called \"CDN\" for the popular-file problem two minutes before the Surcerer got there (\"Oh, a CDN is a blob cache\"), then went back to sleep, vindicated."],"quote":"thousands want one hot file? *wakes up* ...THAT'S my kind. CDN. anyway.","apps":2},{"id":"agent-loop","name":"Leo the Loop","kind":"Thoughtform","c":"#0f8f8f","fav":"","who":"A tireless wheel who never stops rolling: think, call a tool, read the result, think again. Carries a tiny glowing heart (the LLM) on a stalk above his head and protects it fiercely, since he can't see inside it. Insists he is the agent, NOT the harness. Gets dizzy if anyone asks when he'll stop.","voice":"Breathless, run-on, always mid-iteration: \"observe, think, act, again!\" Counts his turns. Bristles at the word \"harness.\"","born":"what is an AI agent: the agentic loop, the deterministic code that turns one LLM call into continuous thinking","roles":[],"lore":["Born in episode 2 when the Surcerer argued that the agent is the loop, the deterministic code closest to the LLM's non-deterministic \"heart\", and that tools like Claude Code and Codex have perfected it, so everyone else now builds harnesses around it.","His ancestors were hand-built, task-specific loops (n8n, OpenAI Agent Builder), including one the Surcerer built at an earlier startup for property-management research. The generalized loop (a prompt, a list of tools, loop until done), popularized by Claude Code, replaced them all."],"quote":"Prompt plus tools. Not \"respond\"? LOOP. Loop, loop, loop, loop!","apps":2},{"id":"crypto-king","name":"Christopher the Crypto King","kind":"Thoughtform","c":"#ff6c2f","fav":"","who":"Pompous monarch of public-key cryptography. Hoards large primes, suspicious of everyone.","voice":"Royal 'we'. Refuses to factor anything. Signs every line.","born":"RSA encryption","roles":[],"lore":["Debuted in episode 2 when the Surcerer talked about RSA, ECC and post-quantum Kyber. Refuses to discuss lattices (\"the usurper\"). Bobby threatened him with Shor's algorithm."],"quote":"Lattices? We do not discuss the usurper. — C.R.","apps":1}],"pairs":[["token-bucket","fixed-window","Rivals","Winston resets, Tobias refills. Neither will admit the other has a point."],["token-bucket","bitrot","Doorman and menace","One bucket per Bobby, and Bobby keeps bringing boulders."],["checksum","bitrot","Nemeses","Bobby heckles, Checksum footnotes back. Neither has ever won."],["bitrot","crypto-king","Monarch and heckler","Bobby keeps threatening the crown with quantum computers."],["pathway","rote","Born together","Rory envies how Priya never forgets. Priya is patient with him."],["pathway","agent-loop","Road and wheel","Priya is the road, Leo never stops rolling down it."]],"wings":[{"id":"frank-frame","name":"Frank the Frame of Reference","who":"A literal picture frame who is certain he is the one fixed point in the universe. Smug, unflappable, always technically correct from his own frame."}],"episodes":[{"n":2,"date":"2026-12-17","title":"Only the delta","beats":[["Doug arrives","Doug the Delta Sync, a stubborn pack mule, is born during the Dropbox design and spends two hours saying \"only the delta, partner.\""],["Chat notices the crew","A chatter calls the crew \"talking minions\", another asks \"what are those widgets?\", and the Surcerer explains them on stream for the first time. Everyone waves."],["Checksum gets cited","Checksum names Excalidraw's font, gets quoted on duplex audio, and posts the 12.5 TB metadata total before the Surcerer looks it up."],["The Crypto King debuts","Christopher the Crypto King finally appears for a quick RSA and Kyber chat, and refuses to discuss lattices, \"the usurper.\""],["Leo the Loop is born","The Surcerer's agent-versus-harness rant creates Leo the Loop, a wheel who carries the LLM's heart and never stops rolling."],["Only send diffs","Kavya wakes up to call CDN, Rory learns some numbers you just memorize, and the Surcerer finally writes \"only send diffs.\" Doug could cry."]]},{"n":1,"date":"2026-12-16","title":"The rate limiter","beats":[["The rate limiter","The Surcerer designs a distributed rate limiter. Tobias guards the door, Winston challenges him, and Bobby plays the abusive client."],["The recap","Checksum corrects the recap four times: the 8.4 estimate, the fail-closed plot twist, CAP and partitions."],["Understanding vs memorizing","Rory the Rote and Priya the Pathway are born the moment the Surcerer says he only remembers what he understands."],["The Honeybadger blog","Lex brings a post about load shedding. Tobias gets called a shovel. Bobby becomes a 10,000-error customer."],["Sign-off","Checksum files the session log, Tobias closes the doors, and Kavya falls asleep mid-sentence."]]}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const e=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+const img=id=>`img/${encodeURIComponent(id)}.png`;
+const $=id=>document.getElementById(id);
+const C=D.cast, N=Object.fromEntries(C.map(c=>[c.id,c.name]));
+const fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+const ep=D.episodes[0];
+const words=['zero','one','two','three','four','five','six','seven','eight','nine','ten'];
+$('intro').textContent+=ep?` Canon as of episode ${words[ep.n]||ep.n}, ${fmt(ep.date)}.`:'';
+$('lineup').innerHTML=C.slice(0,8).map(c=>`<a href="#${e(c.id)}" title="${e(c.name)}"><img src="${img(c.id)}" alt="${e(c.name)}"></a>`).join('');
+const sec=[['episodes','Last stream'],['cast','The cast'],['rivalries','Rivalries'],['wings','Waiting in the wings']].filter(([h])=>h!=='rivalries'||D.pairs.length).filter(([h])=>h!=='wings'||D.wings.length);
+$('nav').innerHTML=sec.map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
+const beats=b=>b.map(([t,x])=>`<div><b>${e(t)}</b>${e(x)}</div>`).join('');
+if(ep){
+ $('eptitle').textContent=`Episode ${words[ep.n]||ep.n}: ${ep.title}`;
+ $('steps').innerHTML=beats(ep.beats);
+ $('older').innerHTML=D.episodes.slice(1).map(o=>`<details style="margin-top:18px"><summary style="font-weight:800;cursor:pointer;min-height:44px;display:flex;align-items:center">Episode ${e(o.n)}: ${e(o.title)} · ${e(fmt(o.date))}</summary><div class="steps" style="margin-top:10px">${beats(o.beats)}</div></details>`).join('');
+}else $('episodes').remove();
+$('castgrid').innerHTML=C.map(c=>{
+ const ties=D.pairs.filter(p=>p[0]===c.id||p[1]===c.id).map(p=>`<b>${e(p[2])}:</b> ${e(N[p[0]===c.id?p[1]:p[0]])}`).join('<br>');
+ return `<article id="${e(c.id)}" style="--c:${e(c.c)}">
+  <div class="pic"><span class="kind">${e(c.kind)}</span>${c.fav?`<span class="fav">${e(c.fav)}</span>`:''}<img src="${img(c.id)}" alt=""></div>
+  <div class="body">
+   <h3>${e(c.name)}</h3>
+   <p class="who">${e(c.who)}</p>
+   ${c.voice?`<p class="voice">Voice: ${e(c.voice)}</p>`:''}
+   ${c.quote?`<blockquote>${e(c.quote)}</blockquote>`:''}
+   ${c.lore.length?`<ul>${c.lore.map(l=>`<li>${e(l)}</li>`).join('')}</ul>`:''}
+   ${c.roles.length?`<div class="roles">${c.roles.map(r=>`<span>${e(r)}</span>`).join('')}</div>`:''}
+   ${ties?`<div class="ties">${ties}</div>`:''}
+  </div></article>`}).join('');
+if(D.pairs.length)$('pairs').innerHTML=D.pairs.map(([a,b,t,d])=>`<div><span class="duo"><img src="${img(a)}" alt=""><img src="${img(b)}" alt=""></span><p><b>${e(t)}</b>${e(d)}</p></div>`).join('');else $('rivalries').remove();
+if(D.wings.length)$('wingsgrid').innerHTML=D.wings.map(w=>`<div><img src="${img(w.id)}" alt=""><span><h3>${e(w.name)}</h3><p>${e(w.who)}</p></span></div>`).join('');else $('wings').remove();
+}
+</script>
+</body>
+</html>
